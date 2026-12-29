@@ -1,0 +1,31 @@
+name: Bug report · Ошибка
+description: Tell us what went wrong. Расскажи, что пошло не так.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is public. Omit credentials, private code, paths and conversations.
+        Отчёт публичный. Скрой пароли, ключи, код, пути и переписки.
+  - type: input
+    id: version
+    attributes:
+      label: NEKYIA and macOS versions · Версии приложения и macOS
+      placeholder: Alpha 115, macOS 26.2, M2
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do? · Что ты делал?
+      description: Include the agent and whether you used a Mac or an SSH server, if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened? · Что произошло?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect? · Какого результата ждал?

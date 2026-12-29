@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private security report · Сообщить об уязвимости
+    url: https://github.com/Neky777/nekyia-feedback/security/advisories/new
+    about: Share sensitive security information privately. Отчёт доступен сопровождающим проекта.

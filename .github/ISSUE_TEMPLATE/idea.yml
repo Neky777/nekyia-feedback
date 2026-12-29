@@ -1,0 +1,17 @@
+name: Suggest a change · Предложение
+description: Tell us what would make your workflow easier. Что можно сделать удобнее?
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: This is public. Keep personal and project details private. Не публикуй личные данные и рабочие материалы.
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do? · Что ты хочешь сделать?
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: What would help? · Как тебе было бы удобнее?
